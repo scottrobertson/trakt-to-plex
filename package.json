@@ -6,8 +6,8 @@
   "license": "MIT",
   "type": "module",
   "dependencies": {
-    "axios": "^1.15.2",
-    "chalk": "^5.6.2",
+    "axios": "^1.18.1",
+    "chalk": "^6.0.0",
     "trakt.tv": "^8.2.0"
   },
   "scripts": {
