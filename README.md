@@ -42,6 +42,14 @@ You can run the tool without actually marking anything as watched:
 npm run sync -- --dry-run
 ```
 
+### Tests
+
+The tests run against a fake Plex server, so they don't need any config:
+
+```shell
+npm test
+```
+
 ### Notes
 
 - This tool is early, and you should read the code before using it

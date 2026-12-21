@@ -11,6 +11,7 @@
     "trakt.tv": "^8.4.0"
   },
   "scripts": {
-    "sync": "node bin/sync.js"
+    "sync": "node bin/sync.js",
+    "test": "node --test \"test/*.test.js\""
   }
 }
